@@ -1,0 +1,124 @@
+{
+  "252cbe71-5518-4024-9f96-d6603dd64cf6": {
+    "file_id": "252cbe71-5518-4024-9f96-d6603dd64cf6",
+    "filename": "Tolstoy.txt",
+    "original_size": 2730682,
+    "size_mb": 2.6,
+    "chunks": [
+      {
+        "chunk_id": "Tolstoy.txt.part0.252cbe71-5518-4024-9f96-d6603dd64cf6.bin",
+        "chunk_index": 0,
+        "worker_port": 8001,
+        "size": 910227,
+        "worker_id": 1
+      },
+      {
+        "chunk_id": "Tolstoy.txt.part1.252cbe71-5518-4024-9f96-d6603dd64cf6.bin",
+        "chunk_index": 1,
+        "worker_port": 8002,
+        "size": 910227,
+        "worker_id": 2
+      },
+      {
+        "chunk_id": "Tolstoy.txt.part2.252cbe71-5518-4024-9f96-d6603dd64cf6.bin",
+        "chunk_index": 2,
+        "worker_port": 8003,
+        "size": 910227,
+        "worker_id": 3
+      },
+      {
+        "chunk_id": "Tolstoy.txt.part3.252cbe71-5518-4024-9f96-d6603dd64cf6.bin",
+        "chunk_index": 3,
+        "worker_port": 8001,
+        "size": 1,
+        "worker_id": 1
+      }
+    ],
+    "uploaded_at": "2026-01-18T10:11:31.928690",
+    "distribution": {
+      "worker-1": 2,
+      "worker-2": 1,
+      "worker-3": 1
+    },
+    "content_type": "text/plain"
+  },
+  "b8011d84-01c8-40d3-9c0f-6241956fe68e": {
+    "file_id": "b8011d84-01c8-40d3-9c0f-6241956fe68e",
+    "filename": "27A_18625.txt",
+    "original_size": 18815,
+    "size_mb": 0.02,
+    "chunks": [
+      {
+        "chunk_id": "27A_18625.txt.part0.b8011d84-01c8-40d3-9c0f-6241956fe68e.bin",
+        "chunk_index": 0,
+        "worker_port": 8001,
+        "size": 6271,
+        "worker_id": 1
+      },
+      {
+        "chunk_id": "27A_18625.txt.part1.b8011d84-01c8-40d3-9c0f-6241956fe68e.bin",
+        "chunk_index": 1,
+        "worker_port": 8002,
+        "size": 6271,
+        "worker_id": 2
+      },
+      {
+        "chunk_id": "27A_18625.txt.part2.b8011d84-01c8-40d3-9c0f-6241956fe68e.bin",
+        "chunk_index": 2,
+        "worker_port": 8003,
+        "size": 6271,
+        "worker_id": 3
+      },
+      {
+        "chunk_id": "27A_18625.txt.part3.b8011d84-01c8-40d3-9c0f-6241956fe68e.bin",
+        "chunk_index": 3,
+        "worker_port": 8001,
+        "size": 2,
+        "worker_id": 1
+      }
+    ],
+    "uploaded_at": "2026-01-18T10:16:25.445966",
+    "distribution": {
+      "worker-1": 2,
+      "worker-2": 1,
+      "worker-3": 1
+    },
+    "content_type": "text/plain"
+  },
+  "bb531e81-8f56-452d-9b55-d712bf72dab1": {
+    "file_id": "bb531e81-8f56-452d-9b55-d712bf72dab1",
+    "filename": "27B_18625.txt",
+    "original_size": 379596,
+    "size_mb": 0.36,
+    "chunks": [
+      {
+        "chunk_id": "27B_18625.txt.part0.bb531e81-8f56-452d-9b55-d712bf72dab1.bin",
+        "chunk_index": 0,
+        "worker_port": 8001,
+        "size": 126532,
+        "worker_id": 1
+      },
+      {
+        "chunk_id": "27B_18625.txt.part1.bb531e81-8f56-452d-9b55-d712bf72dab1.bin",
+        "chunk_index": 1,
+        "worker_port": 8002,
+        "size": 126532,
+        "worker_id": 2
+      },
+      {
+        "chunk_id": "27B_18625.txt.part2.bb531e81-8f56-452d-9b55-d712bf72dab1.bin",
+        "chunk_index": 2,
+        "worker_port": 8003,
+        "size": 126532,
+        "worker_id": 3
+      }
+    ],
+    "uploaded_at": "2026-01-18T10:16:41.534278",
+    "distribution": {
+      "worker-1": 1,
+      "worker-2": 1,
+      "worker-3": 1
+    },
+    "content_type": "text/plain"
+  }
+}
